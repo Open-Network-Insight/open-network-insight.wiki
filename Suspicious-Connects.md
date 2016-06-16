@@ -5,7 +5,7 @@ This section contains a walkthrough of the Suspicious connects analyst view.  Th
     
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc1.png)   
 
-2. By clicking on a suspicious connect in the top left section, you will cause the corresponding edge to highlight in the network view (top right), and a log extract will appear in the detail view (lower right). If there is any additional traffic that is part of the communication it will appear along with the details of the suspicious connect.  Your view should look similar to the one below.
+2. By clicking on a suspicious connect in the top left section, you will cause the corresponding edge to highlight in the network view (top right), and a log extract will appear in the detail view (lower right). If there is any additional traffic that is part of the communication it will appear along with the details of the suspicious connect.  
 
 3. To make the best use of the analyst’s time, the recommended first step is to do the auto-scoring steps, followed by examining the output of attack heuristics.  
 
