@@ -29,6 +29,6 @@ A development version of MPI will be required on the machine where you build the
 
 
 
-** Install Numpy **
+**Install NumPy**
 
 For ONI 1.0.1, the machine learning pipeline requires that numpy be installed on the ML master node. Installation directions for numpy are [here](http://www.scipy.org/install.html).
