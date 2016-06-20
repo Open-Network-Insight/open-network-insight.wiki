@@ -102,7 +102,7 @@ Warning: Query execution time is long and will vary depending on whether Hive or
   Each function will print a message to let you know if its output file was succesfully created/updated.
 
 7. Continue to the Story Board.  
-Once you have saved comments on any suspicious IP, you can continue to the Story board to check the results.  
+Once you have saved comments on any suspicious IP, you can continue to the [Story Board](https://github.com/Open-Network-Insight/open-network-insight/wiki/Story%20Board) to check the results.  
 
   
   
