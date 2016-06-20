@@ -5,12 +5,10 @@ This section contains a walkthrough of the Suspicious Connects analyst view.  Th
 * Flows
     * [Suspicious Connects – Analyst View](Suspicious Connects)
     * [Threat Investigation – Analyst View](Threat Investigation)
-    * [Story Board](Ingest Summary)
+    * [Story Board](Story Board)
     * [Ingest Summary – Analyst View](Ingest Summary)
 * DNS
     * [Suspicious DNS – Analyst View](Suspicious DNS)
     * [Threat Investigation – Analyst View](DNS Threat Investigation)
-    * [Story Board](DNS Story Board)  
-
-
+    * [Story Board](DNS Story Board)      
 
