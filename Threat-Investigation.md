@@ -8,7 +8,7 @@ Users will select a day to investigate, starting at the Suspicious Connects sect
     
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc1.jpg)   
 
-  **Note:** The analyst must score the suspicious connections before moving into Threat Investigation View, please refer to [Suspicious Connects Analyst View](https://github.com/LedaLima/open-network-insight/wiki/Suspicious%20Connects) walkthrough
+  **Note:** The analyst must score the suspicious connections before moving into Threat Investigation View, please refer to [Suspicious Connects Analyst View](https://github.com/Open-Network-Insight/open-network-insight/wiki/Suspicious%20Connects) walkthrough
 
 2. Select **Flows > Threat Investigation** from Open Network Insight Menu.
 
