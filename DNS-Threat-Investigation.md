@@ -8,7 +8,7 @@ Users will select a day to investigate, starting at the Suspicious Connects sect
     
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_sc1.jpg)   
 
-  **Note:** The analyst must previously score the suspicious connections before moving into Threat Investigation View, please refer to [DNS Suspicious Connects Analyst View ](https://github.com/LedaLima/open-network-insight/wiki/DNS-Edge-Investigation-Draft) walkthrough.  
+  **Note:** The analyst must previously score the suspicious connections before moving into Threat Investigation View, please refer to [DNS Suspicious Connects Analyst View ](https://github.com/Open-Network-Insight/open-network-insight/wiki/Suspicious%20DNS) walkthrough.  
   
 2. Select **DNS > Threat Investigation** from Open Network Insight Menu.  
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti1.jpg) 
@@ -59,7 +59,7 @@ You can include a title and a short description, including linebreaks.
   of the form. This file is used at the Story Board section to display all the comments entered by the user, as well it will serve as a index of the threats analyzed.   
   
 7. Continue to the Story Board.  
-Once you have saved comments on any suspicious IP or domain, you can continue to the Story board to check the results.  
+Once you have saved comments on any suspicious IP or domain, you can continue to the [Story Board](https://github.com/Open-Network-Insight/open-network-insight/wiki/DNS%20Story%20Board) to check the results.  
 
  
 **Input files**
