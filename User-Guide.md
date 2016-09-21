@@ -14,7 +14,7 @@ This section contains a walk-through of the User Interface view.  The intended a
 * Proxy
      * [Suspicious Proxy - Analyst View](Suspicious Proxy)
      * [Threat Investigation - Analyst View](Proxy Threat Investigation)
-     * [Storyboard](Proxy Story Board)
+     * [Storyboard](Proxy Storyboard)
 
 
  
