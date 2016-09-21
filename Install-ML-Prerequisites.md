@@ -1,6 +1,5 @@
 Building or installing prerequisites should be done in a directory created under the /home/_solution-user_/ directory.  It is recommended to create a temporary folder called “src” so that it can be deleted easily after successful validation.
 
-**Note:** Building from source should be done ONLY on an Edge node, **not on a DataNode!**
 
     mkdir src
     cd src
@@ -27,8 +26,3 @@ A development version of MPI will be required on the machine where you build the
     #TBD creat path variables and sh
 
 
-
-
-**Install NumPy**
-
-For ONI 1.0.1, the machine learning pipeline requires that numpy be installed on the ML master node. Installation directions for numpy are [here](http://www.scipy.org/install.html).

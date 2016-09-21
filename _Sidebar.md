@@ -4,35 +4,34 @@
 * [Planning Guide](Planning Guide)  
    * [Deployment Option 1: Pure Hadoop](Pure Hadoop)
    * [Deployment Option 2: Hybrid Hadoop / Virtual](Hybrid Hadoop)
-* [Development Guide](Development-Guide) 
-   * [Ingest](Ingest-Development-Guide)
-   * [Machine Learning](ML-Dev-Guide)
-   * [Operational Analytics](OA-Dev-Guide)
 * [Deployment Guide](Deployment Guide)
-* [Installation Guide](Installation Guide)
-  * Step 0: Initial Configuration
+* [Installation & Configuration Guides](Installation & Configuration Guides)
+  * Initial Configuration
      * [Configure User Accounts](Configure User Accounts)
      * [Edit Solution Configuration](Edit Solution Configuration).
      * [Setup HDFS](Setup HDFS)
-  * Step 1: Ingest Component Installation
-     * [Install Prerequisites](Install Ingest Prerequisites)
-     * [Install and Configure Ingest](Install and Configure Ingest)
-     * [Validate](Validate ingest)
-  * Step 2: Machine Learning
+  * Ingest Component 
+     * [Installation & Configuration Guide](https://github.com/Open-Network-Insight/oni-ingest/tree/dev#open-network-insight-ingest-framework)
+  * Machine Learning
      * [Install Prerequisites](Install ML Prerequisites).
-     * [Install and Configure ML](Install and Configure ML)
-     * [Validate](Validate ML)
-  * Step 3: Operational Analytics Component Installation
-     * [Install Prerequisites](Install OA Prerequisites).
-     * [Install OA solution](Install OA Solution)
-     * [Validate](Validate OA)
+     * [Installation & Configuration Guide](Install and Configure ML)
+     * [Running ML](Running ML)
+  * Operational Analytics & User Interface
+     * [Installation Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/blob/dev/oa/INSTALL.md#oni-operational-analytics)
+     * [Components Configuration Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/tree/dev/oa/components#components)
+     * [Installation Guide - User Interface](https://github.com/Open-Network-Insight/oni-oa/blob/dev/ui/INSTALL.md#installation-guide)
 * [User Guide](User Guide)
   * Flows
     * [Suspicious Connects – Analyst View](Suspicious Connects)
     * [Threat Investigation – Analyst View](Threat Investigation)
-    * [Story Board](Story Board)
+    * [Storyboard](Storyboard)
     * [Ingest Summary – Analyst View](Ingest Summary)
   * DNS
     * [Suspicious DNS – Analyst View](Suspicious DNS)
     * [Threat Investigation – Analyst View](DNS Threat Investigation)
-    * [Story Board](DNS Story Board)      
+    * [Storyboard](DNS Storyboard) 
+  * Proxy
+    * [Suspicious Proxy - Analyst View](Suspicious Proxy)
+    * [Threat Investigation - Analyst View](Proxy Threat Investigation)
+    * [Storyboard](Proxy Storyboard)
+* [ONI Demo](https://github.com/Open-Network-Insight/oni-demo#running-demo-on-docker)
