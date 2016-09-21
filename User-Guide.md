@@ -10,7 +10,7 @@ This section contains a walk-through of the User Interface view.  The intended a
 * DNS
     * [Suspicious DNS – Analyst View](Suspicious DNS)
     * [Threat Investigation – Analyst View](DNS Threat Investigation)
-    * [Storyboard](DNS Story Board)
+    * [Storyboard](DNS Storyboard)
 * Proxy
      * [Suspicious Proxy - Analyst View](Suspicious Proxy)
      * [Threat Investigation - Analyst View](Proxy Threat Investigation)
