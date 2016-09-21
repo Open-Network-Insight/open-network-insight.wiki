@@ -11,7 +11,7 @@
      * [Edit Solution Configuration](Edit Solution Configuration).
      * [Setup HDFS](Setup HDFS)
   * Ingest Component 
-     * [Installation & Configuration Guide](https://github.com/Open-Network-Insight/oni-ingest/tree/dev#open-network-insight-ingest-framework)
+     * [Installation & Configuration Guide](https://github.com/Open-Network-Insight/oni-ingest/tree/1.1#open-network-insight-ingest-framework)
   * Machine Learning
      * [Install Prerequisites](Install ML Prerequisites).
      * [Installation & Configuration Guide](Install and Configure ML)
