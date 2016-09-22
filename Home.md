@@ -1,6 +1,5 @@
-# Open Network Insight
-
-* [Overview of Open Network Insight](Overview of Open Network Insight)
+# Apache Spot
+* [Overview of Apache Spot](Overview of Apache Spot)
    * [Technical Overview](Technical Overview)
 * [Planning Guide](Planning Guide)  
    * [Deployment Option 1: Pure Hadoop](Pure Hadoop)
@@ -35,5 +34,5 @@
     * [Suspicious Proxy – Analyst View](Suspicious Proxy)  
     * [Threat Investigation – Analyst View](Proxy Threat Investigation)
     * [Storyboard](Proxy Storyboard)    
-* [ONI Demo](https://github.com/Open-Network-Insight/oni-demo#running-demo-on-docker)
+* [Apache Spot Demo](https://github.com/Open-Network-Insight/oni-demo#running-demo-on-docker)
 
