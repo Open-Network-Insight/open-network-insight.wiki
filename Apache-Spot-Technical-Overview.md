@@ -1,4 +1,4 @@
-Open Network Insight is a solution built to leverage strong technology in both “big data” and scientific computing disciplines. While the solution solves problems end-to-end, components may be leveraged individually or integrated into other solutions. All components can output data in CSV format, maximizing interoperability.
+Apache Spot is a solution built to leverage strong technology in both “big data” and scientific computing disciplines. While the solution solves problems end-to-end, components may be leveraged individually or integrated into other solutions. All components can output data in CSV format, maximizing interoperability.
 
 ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_technical_overviewv02.jpg)
 
