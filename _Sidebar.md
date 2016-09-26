@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Overview of Apache Spot](Overview of Open Network Insight)
+* [Overview of Apache Spot](Overview of Apache Spot)
    * [Technical Overview](Technical Overview)
 * [Planning Guide](Planning Guide)  
    * [Deployment Option 1: Pure Hadoop](Pure Hadoop)
