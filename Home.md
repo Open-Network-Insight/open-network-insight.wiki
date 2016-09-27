@@ -1,4 +1,4 @@
-# Apache Spot
+# Apache Spot (Incubating)
 * [Overview of Apache Spot](Overview of Apache Spot)
    * [Technical Overview](Technical Overview)
 * [Planning Guide](Planning Guide)  
