@@ -4,7 +4,7 @@ The deployment section provides a summarized view of the installation and recomm
 
 **Component Distribution**
 
-There are three components in Apache Spot:
+There are three components in Apache Spot (Incubating):
 
 * **Ingest** – binary and log files are captured or transferred into the Hadoop cluster, where they are transformed and loaded into solution data stores
 * **Machine Learning** – machine learning algorithms are used to add additional learning information to the ingest data, which is used to filter and sort raw data.
