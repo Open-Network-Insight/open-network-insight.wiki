@@ -1,6 +1,6 @@
 # Apache Spot (Incubating)
 * [Overview of Apache Spot](Overview of Apache Spot  (Incubating))
-   * [Technical Overview](Technical Overview)
+   * [Technical Overview](Technical-Overview)
 * [Planning Guide](Planning Guide)  
    * [Deployment Option 1: Pure Hadoop](Pure Hadoop)
    * [Deployment Option 2: Hybrid Hadoop / Virtual](Hybrid Hadoop)
