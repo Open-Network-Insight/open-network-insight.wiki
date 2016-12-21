@@ -1,49 +1,32 @@
-**On the edge server, recursively clone the oni-ml repository.**
+**Build the Spark application**
 
-    [soluser@edge-server]$ git clone --recursive https://github.com/Open-Network-Insight/oni-ml.git
-    cd oni-ml/oni-lda-c/
-    make clean
+Build spot-ml Spark application.
 
-**Edit machinefile**.  This file tells the MPI engine how many workers will be created and on which host.
-
-    [soluser@edge-server]$ vim /oni-lda-c/machinefile
-
-Modify the machine file to contain the exact same nodes that you used for the NODES environment variable, along with the number of workers.  The file will have the same format (watch the ‘:’):
-
-    [soluser@edge-server]$ cat /oni-lda-c/machinefile 
-    Host1:5
-    Host2:5
-    Host3:5
-    Host4:5 
-
-**EDIT MPI VARIABLES IN /etc/duxbay.conf**  In the configuration file /etc/duxbay.conf set the following variables
-
-    MPI_CMD  - the command line to invoke MPI execution, ie. mpiexec
-    PROCESS_COUNT - the total number of processes across all MPI nodes
-    MPI_PREP_CMD - Optional sourcing of variable or similar environment wrangling to invoke MPI. Can be empty.
-
-**The build step**
-
-Build the oni-ml jar for Spark.
-
-    [soluser@edge-server]$ cd oni-ml
+    [soluser@edge-server]$ cd spot-ml
     [soluser@edge-server]$ sbt assembly
 
-Build the oni-lda-c code.
+Copy the entire spot-ml folder to the primary ML node, the node that will launch Spark application.  For simplicity, this is often the lowest-numbered node in this role. Log in to the primary ML node.
 
-    [soluser@edge-server]$ cd oni-lda-c/
-    [soluser@edge-server]$ make
+    [soluser@edge-server]$ scp –r spot-ml node-ml:/home/solution_user/.
+    [soluser@edge-server]$ ssh node-ml
+    [soluser@node-04]$cd /home/solution_user/spot-ml
 
-Copy the entire oni-ml folder to the primary ML node, the node that will launch the mpiexec command and do the local processing.  For simplicity, this is often the lowest-numbered node in this role.  Log in to the primary ML node.
+**Edit configuration variables in /etc/spot.conf**
 
-    [soluser@edge-server]$ scp –r ml node-04:/home/"soluser"/.
-    [soluser@edge-server]$ ssh node-04
-    [soluser@node-04]$cd /home/"soluser"/ml
+If it hasn't been done, copy /etc/spot.conf to ML node.
 
-The completed and configured ML pipeline needs to be copied to all the nodes.  The script install_ml.sh does this with the help of the NODES variable
+Once /etc/spot.conf is in ML node, make sure the following configurations are set:
+     
+     SPK_EXEC - Number of Spark executors
+     SPK_EXEC_MEM - Total memory per executor
+     SPK_DRIVER_MEM - Total driver memory
+     SPK_DRIVER_MAX_RESULTS - Total memory for driver max results
+     SPK_EXEC_CORES - Number of cores per executor
+     SPK_DRIVER_MEM_OVERHEAD - Driver memory overhead
+     SPAK_EXEC_MEM_OVERHEAD - Executor memory overhead
+     TOL - Results threshold
 
-    [soluser@node-04]$ ./install_ml.sh 
-
+More details about how to set up Spark properties con be found [here](https://github.com/apache/incubator-spot/blob/master/spot-ml/SPARKCONF.md).
 
 
 
