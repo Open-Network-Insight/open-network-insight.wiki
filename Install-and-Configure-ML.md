@@ -7,8 +7,8 @@ Build spot-ml Spark application.
 
 Copy the entire spot-ml folder to the primary ML node, the node that will launch Spark application.  For simplicity, this is often the lowest-numbered node in this role. Log in to the primary ML node.
 
-    [soluser@edge-server]$ scp –r spot-ml node-ml:/home/solution_user/.
-    [soluser@edge-server]$ ssh node-ml
+    [soluser@edge-server]$ scp –r spot-ml node-04:/home/solution_user/.
+    [soluser@edge-server]$ ssh node-04
     [soluser@node-04]$cd /home/solution_user/spot-ml
 
 **Edit configuration variables in /etc/spot.conf**
